@@ -1,0 +1,8 @@
+{
+  "name": "Steady — Free Student Focus & Anti-Distraction Workspace",
+  "description": "A completely free, privacy-first anti-distraction and study focus workspace for students with app time budgets, mindful friction pauses, distraction-free lecture viewing, schedules, and focus timers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
